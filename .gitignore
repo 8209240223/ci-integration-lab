@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 本项目：本地虚拟环境不入库
+.venv/
+venv/
+
+# 测试运行产物
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
