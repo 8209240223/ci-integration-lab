@@ -122,7 +122,7 @@ jobs:
 
       - name: Upload gateway stderr if tests failed
         if: failure()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: gateway-stderr
           path: /tmp/pytest-*/**/gateway.stderr.log
@@ -203,7 +203,7 @@ jobs:
 
       - name: Upload drift log
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: contract-drift-log
           path: drift.log
