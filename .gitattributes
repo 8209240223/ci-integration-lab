@@ -1,0 +1,8 @@
+# 统一用 LF 入库，避免 Windows 开发机上 checkout 出 CRLF
+# 导致 CI（Linux）里出现「本地能过、CI 挂掉」的诡异问题。
+* text=auto eol=lf
+
+# 二进制文件不要做换行转换
+*.png binary
+*.jpg binary
+*.ico binary
